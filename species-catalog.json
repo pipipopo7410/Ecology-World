@@ -1,0 +1,1239 @@
+{
+  "schema": 1,
+  "version": "1.8.0",
+  "producers": [
+    {
+      "id": "t_moss",
+      "name": "苔蘚",
+      "biome": "tundra",
+      "role": "producer",
+      "model": "moss",
+      "color": "#a4b98b",
+      "count": 5,
+      "scale": 0.8,
+      "note": "低矮成片，適應短生長季",
+      "feedsOn": []
+    },
+    {
+      "id": "t_sedge",
+      "name": "莎草",
+      "biome": "tundra",
+      "role": "producer",
+      "model": "grass",
+      "color": "#afbd76",
+      "count": 4,
+      "scale": 0.85,
+      "note": "耐寒草本植物",
+      "feedsOn": []
+    },
+    {
+      "id": "t_willow",
+      "name": "矮柳",
+      "biome": "tundra",
+      "role": "producer",
+      "model": "shrub",
+      "color": "#7d9d69",
+      "count": 3,
+      "scale": 0.8,
+      "note": "貼近地面的木本植物",
+      "feedsOn": []
+    },
+    {
+      "id": "c_spruce",
+      "name": "雲杉",
+      "biome": "conifer",
+      "role": "producer",
+      "model": "spruce",
+      "color": "#356b57",
+      "count": 4,
+      "scale": 1.0,
+      "note": "針狀葉、尖錐形樹冠",
+      "feedsOn": []
+    },
+    {
+      "id": "c_pine",
+      "name": "松樹",
+      "biome": "conifer",
+      "role": "producer",
+      "model": "pine",
+      "color": "#508464",
+      "count": 4,
+      "scale": 1.0,
+      "note": "針葉與明顯樹幹",
+      "feedsOn": []
+    },
+    {
+      "id": "c_bilberry",
+      "name": "越橘",
+      "biome": "conifer",
+      "role": "producer",
+      "model": "berry",
+      "color": "#4c8655",
+      "count": 4,
+      "scale": 0.85,
+      "note": "森林下層灌木",
+      "feedsOn": []
+    },
+    {
+      "id": "d_oak",
+      "name": "櫟樹",
+      "biome": "deciduous",
+      "role": "producer",
+      "model": "roundtree",
+      "color": "#6ea45d",
+      "count": 4,
+      "scale": 1.0,
+      "note": "寬闊樹冠",
+      "feedsOn": []
+    },
+    {
+      "id": "d_maple",
+      "name": "楓樹",
+      "biome": "deciduous",
+      "role": "producer",
+      "model": "roundtree",
+      "color": "#d69b5c",
+      "count": 4,
+      "scale": 0.92,
+      "note": "秋冬常出現變色落葉",
+      "feedsOn": []
+    },
+    {
+      "id": "d_fern",
+      "name": "蕨類",
+      "biome": "deciduous",
+      "role": "producer",
+      "model": "fern",
+      "color": "#4e945b",
+      "count": 5,
+      "scale": 0.88,
+      "note": "森林下層植物",
+      "feedsOn": []
+    },
+    {
+      "id": "e_fig",
+      "name": "榕樹",
+      "biome": "evergreen",
+      "role": "producer",
+      "model": "tropicaltree",
+      "color": "#2d8058",
+      "count": 4,
+      "scale": 1.0,
+      "note": "常綠闊葉、樹冠茂密",
+      "feedsOn": []
+    },
+    {
+      "id": "e_kapok",
+      "name": "木棉類大樹",
+      "biome": "evergreen",
+      "role": "producer",
+      "model": "talltree",
+      "color": "#329a60",
+      "count": 3,
+      "scale": 1.15,
+      "note": "高大樹冠、板根",
+      "feedsOn": []
+    },
+    {
+      "id": "e_palm",
+      "name": "棕櫚",
+      "biome": "evergreen",
+      "role": "producer",
+      "model": "palm",
+      "color": "#539964",
+      "count": 4,
+      "scale": 1.0,
+      "note": "葉聚集在幹頂",
+      "feedsOn": []
+    },
+    {
+      "id": "e_fern",
+      "name": "林下蕨類",
+      "biome": "evergreen",
+      "role": "producer",
+      "model": "fern",
+      "color": "#3c9561",
+      "count": 5,
+      "scale": 0.9,
+      "note": "林下耐陰植被",
+      "feedsOn": []
+    },
+    {
+      "id": "g_grass",
+      "name": "高草",
+      "biome": "grassland",
+      "role": "producer",
+      "model": "grass",
+      "color": "#a2bb62",
+      "count": 8,
+      "scale": 0.95,
+      "note": "大片草本植被",
+      "feedsOn": []
+    },
+    {
+      "id": "g_shortgrass",
+      "name": "矮草",
+      "biome": "grassland",
+      "role": "producer",
+      "model": "grass",
+      "color": "#82a75a",
+      "count": 6,
+      "scale": 0.7,
+      "note": "草本植物也有高矮差異",
+      "feedsOn": []
+    },
+    {
+      "id": "g_acacia",
+      "name": "金合歡",
+      "biome": "grassland",
+      "role": "producer",
+      "model": "acacia",
+      "color": "#7ba05a",
+      "count": 3,
+      "scale": 1.0,
+      "note": "開展成傘狀的樹冠",
+      "feedsOn": []
+    },
+    {
+      "id": "g_baobab",
+      "name": "猴麵包樹",
+      "biome": "grassland",
+      "role": "producer",
+      "model": "baobab",
+      "color": "#8b9d60",
+      "count": 2,
+      "scale": 1.0,
+      "note": "膨大的樹幹",
+      "feedsOn": []
+    },
+    {
+      "id": "s_cactus",
+      "name": "巨柱仙人掌",
+      "biome": "desert",
+      "role": "producer",
+      "model": "cactus",
+      "color": "#4e9976",
+      "count": 3,
+      "scale": 1.0,
+      "note": "針狀葉、肉質莖",
+      "feedsOn": []
+    },
+    {
+      "id": "s_agave",
+      "name": "龍舌蘭",
+      "biome": "desert",
+      "role": "producer",
+      "model": "agave",
+      "color": "#679d81",
+      "count": 5,
+      "scale": 0.86,
+      "note": "肉質葉成叢",
+      "feedsOn": []
+    },
+    {
+      "id": "s_creosote",
+      "name": "耐旱灌木",
+      "biome": "desert",
+      "role": "producer",
+      "model": "shrub",
+      "color": "#8a9a62",
+      "count": 4,
+      "scale": 0.78,
+      "note": "植株稀疏、適應乾旱",
+      "feedsOn": []
+    },
+    {
+      "id": "r_diatom",
+      "name": "附著矽藻群",
+      "biome": "river",
+      "role": "producer",
+      "model": "algaeRock",
+      "color": "#79af80",
+      "count": 3,
+      "scale": 0.78,
+      "note": "岩石上的藻類群落；單細胞不可直接看見",
+      "feedsOn": []
+    },
+    {
+      "id": "r_greenalgae",
+      "name": "附著綠藻",
+      "biome": "river",
+      "role": "producer",
+      "model": "algaeRock",
+      "color": "#4aa979",
+      "count": 4,
+      "scale": 0.78,
+      "note": "藻類覆蓋河床石塊",
+      "feedsOn": []
+    },
+    {
+      "id": "r_aquaticmoss",
+      "name": "水生苔蘚",
+      "biome": "river",
+      "role": "producer",
+      "model": "moss",
+      "color": "#4e896d",
+      "count": 4,
+      "scale": 0.9,
+      "note": "附著於水底的植物",
+      "feedsOn": []
+    },
+    {
+      "id": "l_lily",
+      "name": "睡蓮",
+      "biome": "lake",
+      "role": "producer",
+      "model": "lily",
+      "color": "#74af63",
+      "count": 5,
+      "scale": 0.95,
+      "note": "浮葉植物",
+      "feedsOn": []
+    },
+    {
+      "id": "l_pondweed",
+      "name": "眼子菜",
+      "biome": "lake",
+      "role": "producer",
+      "model": "pondweed",
+      "color": "#4d9e67",
+      "count": 5,
+      "scale": 0.86,
+      "note": "沉水植物",
+      "feedsOn": []
+    },
+    {
+      "id": "l_phyto",
+      "name": "浮游綠藻樣區",
+      "biome": "lake",
+      "role": "producer",
+      "model": "microPlankton",
+      "color": "#5cac8c",
+      "count": 3,
+      "scale": 0.8,
+      "note": "以水體樣區呈現，並非單一細胞大小",
+      "feedsOn": []
+    },
+    {
+      "id": "es_mangrove",
+      "name": "水筆仔",
+      "biome": "estuary",
+      "role": "producer",
+      "model": "mangrove",
+      "color": "#598e65",
+      "count": 4,
+      "scale": 1.0,
+      "note": "紅樹林植物，具有特殊根系",
+      "feedsOn": []
+    },
+    {
+      "id": "es_avicennia",
+      "name": "海茄苳",
+      "biome": "estuary",
+      "role": "producer",
+      "model": "mangrove",
+      "color": "#6f9971",
+      "count": 3,
+      "scale": 0.92,
+      "note": "耐鹽紅樹林植物",
+      "feedsOn": []
+    },
+    {
+      "id": "es_diatom",
+      "name": "泥灘矽藻群",
+      "biome": "estuary",
+      "role": "producer",
+      "model": "algaeRock",
+      "color": "#83ac69",
+      "count": 5,
+      "scale": 0.7,
+      "note": "泥灘上的微小生產者",
+      "feedsOn": []
+    },
+    {
+      "id": "i_ulva",
+      "name": "石蓴",
+      "biome": "intertidal",
+      "role": "producer",
+      "model": "seaweed",
+      "color": "#4ba970",
+      "count": 5,
+      "scale": 0.8,
+      "note": "綠色片狀海藻",
+      "feedsOn": []
+    },
+    {
+      "id": "i_sargassum",
+      "name": "馬尾藻",
+      "biome": "intertidal",
+      "role": "producer",
+      "model": "kelp",
+      "color": "#8c9560",
+      "count": 4,
+      "scale": 0.8,
+      "note": "分枝的褐藻",
+      "feedsOn": []
+    },
+    {
+      "id": "i_microalgae",
+      "name": "岩面微藻",
+      "biome": "intertidal",
+      "role": "producer",
+      "model": "algaeRock",
+      "color": "#668d61",
+      "count": 5,
+      "scale": 0.68,
+      "note": "覆蓋岩面的微小藻類",
+      "feedsOn": []
+    },
+    {
+      "id": "co_turf",
+      "name": "礁岩藻類",
+      "biome": "coral",
+      "role": "producer",
+      "model": "seaweed",
+      "color": "#4fae7b",
+      "count": 5,
+      "scale": 0.75,
+      "note": "礁岩表面的光合藻類",
+      "feedsOn": []
+    },
+    {
+      "id": "co_seagrass",
+      "name": "海草",
+      "biome": "coral",
+      "role": "producer",
+      "model": "pondweed",
+      "color": "#65ac6b",
+      "count": 4,
+      "scale": 0.85,
+      "note": "沙質淺海的有花植物",
+      "feedsOn": []
+    },
+    {
+      "id": "co_zoox",
+      "name": "珊瑚共生藻樣區",
+      "biome": "coral",
+      "role": "producer",
+      "model": "symbiotic",
+      "color": "#e7a078",
+      "count": 3,
+      "scale": 0.7,
+      "note": "珊瑚是動物；藻類生活在珊瑚組織內",
+      "feedsOn": []
+    },
+    {
+      "id": "o_diatom",
+      "name": "浮游矽藻樣區",
+      "biome": "ocean",
+      "role": "producer",
+      "model": "microPlankton",
+      "color": "#b5c987",
+      "count": 5,
+      "scale": 0.65,
+      "note": "透光層中的微小生產者",
+      "feedsOn": []
+    },
+    {
+      "id": "o_dino",
+      "name": "浮游甲藻樣區",
+      "biome": "ocean",
+      "role": "producer",
+      "model": "microPlankton",
+      "color": "#92bd8c",
+      "count": 4,
+      "scale": 0.7,
+      "note": "以水體粒子提示，非單細胞放大",
+      "feedsOn": []
+    },
+    {
+      "id": "o_cyano",
+      "name": "浮游藍綠菌樣區",
+      "biome": "ocean",
+      "role": "producer",
+      "model": "microPlankton",
+      "color": "#5ba5a6",
+      "count": 4,
+      "scale": 0.7,
+      "note": "能行光合作用的原核生物",
+      "feedsOn": []
+    }
+  ],
+  "consumers": [
+    {
+      "id": "reindeer",
+      "name": "馴鹿",
+      "biome": "tundra",
+      "role": "primary",
+      "model": "deer",
+      "color": "#b49b7f",
+      "count": 2,
+      "scale": 1.05,
+      "note": "食草與地衣",
+      "feedsOn": [
+        "t_sedge",
+        "t_moss"
+      ]
+    },
+    {
+      "id": "lemming",
+      "name": "旅鼠",
+      "biome": "tundra",
+      "role": "primary",
+      "model": "rodent",
+      "color": "#a68564",
+      "count": 3,
+      "scale": 0.72,
+      "note": "取食草及矮灌木",
+      "feedsOn": [
+        "t_sedge",
+        "t_willow"
+      ]
+    },
+    {
+      "id": "arctic_fox",
+      "name": "北極狐",
+      "biome": "tundra",
+      "role": "secondary",
+      "model": "fox",
+      "color": "#f0eee6",
+      "count": 1,
+      "scale": 0.84,
+      "note": "捕食旅鼠等小動物",
+      "feedsOn": [
+        "lemming"
+      ]
+    },
+    {
+      "id": "snowy_owl",
+      "name": "雪鴞",
+      "biome": "tundra",
+      "role": "secondary",
+      "model": "owl",
+      "color": "#f7f4ed",
+      "count": 1,
+      "scale": 0.8,
+      "note": "捕食旅鼠",
+      "feedsOn": [
+        "lemming"
+      ]
+    },
+    {
+      "id": "moose",
+      "name": "駝鹿",
+      "biome": "conifer",
+      "role": "primary",
+      "model": "moose",
+      "color": "#73533c",
+      "count": 2,
+      "scale": 1.12,
+      "note": "取食木本植物枝葉",
+      "feedsOn": [
+        "c_bilberry"
+      ]
+    },
+    {
+      "id": "snowshoe_hare",
+      "name": "雪兔",
+      "biome": "conifer",
+      "role": "primary",
+      "model": "rabbit",
+      "color": "#c4c0b0",
+      "count": 2,
+      "scale": 0.78,
+      "note": "取食草與嫩枝",
+      "feedsOn": [
+        "c_bilberry"
+      ]
+    },
+    {
+      "id": "wolf",
+      "name": "狼",
+      "biome": "conifer",
+      "role": "secondary",
+      "model": "wolf",
+      "color": "#858e8f",
+      "count": 1,
+      "scale": 1.0,
+      "note": "捕食大型草食動物",
+      "feedsOn": [
+        "moose"
+      ]
+    },
+    {
+      "id": "lynx",
+      "name": "猞猁",
+      "biome": "conifer",
+      "role": "secondary",
+      "model": "cat",
+      "color": "#b5936c",
+      "count": 1,
+      "scale": 0.93,
+      "note": "捕食雪兔",
+      "feedsOn": [
+        "snowshoe_hare"
+      ]
+    },
+    {
+      "id": "deer",
+      "name": "鹿",
+      "biome": "deciduous",
+      "role": "primary",
+      "model": "deer",
+      "color": "#b9855f",
+      "count": 2,
+      "scale": 0.98,
+      "note": "取食嫩葉與草本",
+      "feedsOn": [
+        "d_oak",
+        "d_fern"
+      ]
+    },
+    {
+      "id": "caterpillar",
+      "name": "食葉毛毛蟲",
+      "biome": "deciduous",
+      "role": "primary",
+      "model": "caterpillar",
+      "color": "#89af62",
+      "count": 3,
+      "scale": 0.68,
+      "note": "取食闊葉樹葉",
+      "feedsOn": [
+        "d_maple"
+      ]
+    },
+    {
+      "id": "forest_fox",
+      "name": "狐狸",
+      "biome": "deciduous",
+      "role": "secondary",
+      "model": "fox",
+      "color": "#bd764c",
+      "count": 1,
+      "scale": 0.85,
+      "note": "捕食小型動物；食性多樣",
+      "feedsOn": [
+        "caterpillar"
+      ]
+    },
+    {
+      "id": "forest_owl",
+      "name": "貓頭鷹",
+      "biome": "deciduous",
+      "role": "secondary",
+      "model": "owl",
+      "color": "#876c53",
+      "count": 1,
+      "scale": 0.78,
+      "note": "捕食小型動物",
+      "feedsOn": [
+        "caterpillar"
+      ]
+    },
+    {
+      "id": "sloth",
+      "name": "樹懶",
+      "biome": "evergreen",
+      "role": "primary",
+      "model": "sloth",
+      "color": "#8b8161",
+      "count": 2,
+      "scale": 0.84,
+      "note": "取食樹葉",
+      "feedsOn": [
+        "e_fig"
+      ]
+    },
+    {
+      "id": "toucan",
+      "name": "巨嘴鳥",
+      "biome": "evergreen",
+      "role": "primary",
+      "model": "toucan",
+      "color": "#273332",
+      "count": 2,
+      "scale": 0.88,
+      "note": "在此以取食果實的關係呈現",
+      "feedsOn": [
+        "e_fig"
+      ]
+    },
+    {
+      "id": "tree_frog",
+      "name": "樹蛙",
+      "biome": "evergreen",
+      "role": "secondary",
+      "model": "frog",
+      "color": "#65a767",
+      "count": 2,
+      "scale": 0.7,
+      "note": "捕食昆蟲；完整食物網稍後擴充",
+      "feedsOn": []
+    },
+    {
+      "id": "jaguar",
+      "name": "美洲豹",
+      "biome": "evergreen",
+      "role": "higher",
+      "model": "cat",
+      "color": "#d0a55e",
+      "count": 1,
+      "scale": 1.05,
+      "note": "高階捕食者",
+      "feedsOn": [
+        "sloth"
+      ]
+    },
+    {
+      "id": "zebra",
+      "name": "斑馬",
+      "biome": "grassland",
+      "role": "primary",
+      "model": "zebra",
+      "color": "#f3eee3",
+      "count": 3,
+      "scale": 1.05,
+      "note": "取食禾草",
+      "feedsOn": [
+        "g_grass",
+        "g_shortgrass"
+      ]
+    },
+    {
+      "id": "antelope",
+      "name": "羚羊",
+      "biome": "grassland",
+      "role": "primary",
+      "model": "antelope",
+      "color": "#bba071",
+      "count": 2,
+      "scale": 0.9,
+      "note": "取食草與葉",
+      "feedsOn": [
+        "g_grass",
+        "g_acacia"
+      ]
+    },
+    {
+      "id": "lion",
+      "name": "獅子",
+      "biome": "grassland",
+      "role": "secondary",
+      "model": "lion",
+      "color": "#cea75d",
+      "count": 1,
+      "scale": 1.05,
+      "note": "捕食大型草食動物",
+      "feedsOn": [
+        "zebra",
+        "antelope"
+      ]
+    },
+    {
+      "id": "kangaroo_rat",
+      "name": "袋鼠鼠",
+      "biome": "desert",
+      "role": "primary",
+      "model": "rodent",
+      "color": "#c8ab85",
+      "count": 3,
+      "scale": 0.75,
+      "note": "取食種子與植物",
+      "feedsOn": [
+        "s_creosote"
+      ]
+    },
+    {
+      "id": "grasshopper",
+      "name": "蝗蟲",
+      "biome": "desert",
+      "role": "primary",
+      "model": "grasshopper",
+      "color": "#afba72",
+      "count": 3,
+      "scale": 0.7,
+      "note": "取食植物葉",
+      "feedsOn": [
+        "s_creosote"
+      ]
+    },
+    {
+      "id": "rattlesnake",
+      "name": "響尾蛇",
+      "biome": "desert",
+      "role": "secondary",
+      "model": "snake",
+      "color": "#a79876",
+      "count": 1,
+      "scale": 0.93,
+      "note": "捕食鼠類",
+      "feedsOn": [
+        "kangaroo_rat"
+      ]
+    },
+    {
+      "id": "roadrunner",
+      "name": "走鵑",
+      "biome": "desert",
+      "role": "secondary",
+      "model": "roadrunner",
+      "color": "#736d58",
+      "count": 1,
+      "scale": 0.9,
+      "note": "捕食昆蟲與小型動物",
+      "feedsOn": [
+        "grasshopper"
+      ]
+    },
+    {
+      "id": "river_snail",
+      "name": "食藻螺",
+      "biome": "river",
+      "role": "primary",
+      "model": "snail",
+      "color": "#a08c70",
+      "count": 3,
+      "scale": 0.7,
+      "note": "刮食河床附著藻類",
+      "feedsOn": [
+        "r_diatom"
+      ]
+    },
+    {
+      "id": "mayfly_larva",
+      "name": "刮食型蜉蝣稚蟲",
+      "biome": "river",
+      "role": "primary",
+      "model": "larva",
+      "color": "#8f9b72",
+      "count": 3,
+      "scale": 0.62,
+      "note": "刮食藻類；模型為可見示意",
+      "feedsOn": [
+        "r_greenalgae"
+      ]
+    },
+    {
+      "id": "river_trout",
+      "name": "食蟲魚",
+      "biome": "river",
+      "role": "secondary",
+      "model": "fish",
+      "color": "#79a0a3",
+      "count": 2,
+      "scale": 0.85,
+      "note": "捕食水生昆蟲",
+      "feedsOn": [
+        "mayfly_larva"
+      ]
+    },
+    {
+      "id": "daphnia",
+      "name": "枝角類浮游動物樣區",
+      "biome": "lake",
+      "role": "primary",
+      "model": "microAnimal",
+      "color": "#bfad88",
+      "count": 4,
+      "scale": 0.65,
+      "note": "以水體樣區呈現；不是單一個體大小",
+      "feedsOn": [
+        "l_phyto"
+      ]
+    },
+    {
+      "id": "pond_snail",
+      "name": "食藻螺",
+      "biome": "lake",
+      "role": "primary",
+      "model": "snail",
+      "color": "#a48f76",
+      "count": 3,
+      "scale": 0.72,
+      "note": "刮食水草或附著藻類",
+      "feedsOn": [
+        "l_pondweed"
+      ]
+    },
+    {
+      "id": "lake_perch",
+      "name": "食浮游動物魚",
+      "biome": "lake",
+      "role": "secondary",
+      "model": "fish",
+      "color": "#c1ac73",
+      "count": 2,
+      "scale": 0.84,
+      "note": "取食浮游動物",
+      "feedsOn": [
+        "daphnia"
+      ]
+    },
+    {
+      "id": "mud_snail",
+      "name": "泥灘食藻螺",
+      "biome": "estuary",
+      "role": "primary",
+      "model": "snail",
+      "color": "#9e9786",
+      "count": 3,
+      "scale": 0.7,
+      "note": "取食底棲藻類",
+      "feedsOn": [
+        "es_diatom"
+      ]
+    },
+    {
+      "id": "fiddler_crab",
+      "name": "招潮蟹",
+      "biome": "estuary",
+      "role": "mixed",
+      "model": "crab",
+      "color": "#d29366",
+      "count": 2,
+      "scale": 0.78,
+      "note": "濾食泥中有機物與微藻，食性多樣",
+      "feedsOn": [
+        "es_diatom"
+      ]
+    },
+    {
+      "id": "mudskipper",
+      "name": "彈塗魚",
+      "biome": "estuary",
+      "role": "secondary",
+      "model": "mudfish",
+      "color": "#858974",
+      "count": 2,
+      "scale": 0.83,
+      "note": "捕食小型底棲動物",
+      "feedsOn": []
+    },
+    {
+      "id": "egret",
+      "name": "白鷺",
+      "biome": "estuary",
+      "role": "higher",
+      "model": "heron",
+      "color": "#f0f2eb",
+      "count": 1,
+      "scale": 0.94,
+      "note": "捕食魚類",
+      "feedsOn": [
+        "mudskipper"
+      ]
+    },
+    {
+      "id": "limpet",
+      "name": "笠螺",
+      "biome": "intertidal",
+      "role": "primary",
+      "model": "limpet",
+      "color": "#a99b7b",
+      "count": 3,
+      "scale": 0.7,
+      "note": "刮食岩石表面的藻類",
+      "feedsOn": [
+        "i_microalgae"
+      ]
+    },
+    {
+      "id": "periwinkle",
+      "name": "藻食螺",
+      "biome": "intertidal",
+      "role": "primary",
+      "model": "snail",
+      "color": "#8b8870",
+      "count": 3,
+      "scale": 0.7,
+      "note": "取食海藻與附著藻類",
+      "feedsOn": [
+        "i_ulva"
+      ]
+    },
+    {
+      "id": "whelk",
+      "name": "肉食性海螺",
+      "biome": "intertidal",
+      "role": "secondary",
+      "model": "snail",
+      "color": "#c3a07d",
+      "count": 2,
+      "scale": 0.8,
+      "note": "捕食其他軟體動物",
+      "feedsOn": [
+        "periwinkle"
+      ]
+    },
+    {
+      "id": "seastar",
+      "name": "海星",
+      "biome": "intertidal",
+      "role": "secondary",
+      "model": "star",
+      "color": "#cd8162",
+      "count": 2,
+      "scale": 0.85,
+      "note": "捕食貝類等動物",
+      "feedsOn": []
+    },
+    {
+      "id": "parrotfish",
+      "name": "鸚哥魚",
+      "biome": "coral",
+      "role": "primary",
+      "model": "parrotfish",
+      "color": "#66bca8",
+      "count": 3,
+      "scale": 0.9,
+      "note": "刮食礁岩藻類",
+      "feedsOn": [
+        "co_turf"
+      ]
+    },
+    {
+      "id": "sea_urchin",
+      "name": "海膽",
+      "biome": "coral",
+      "role": "primary",
+      "model": "urchin",
+      "color": "#55566b",
+      "count": 3,
+      "scale": 0.72,
+      "note": "取食海藻",
+      "feedsOn": [
+        "co_turf"
+      ]
+    },
+    {
+      "id": "grouper",
+      "name": "石斑魚",
+      "biome": "coral",
+      "role": "secondary",
+      "model": "grouper",
+      "color": "#b5a077",
+      "count": 1,
+      "scale": 1.08,
+      "note": "捕食其他魚類",
+      "feedsOn": [
+        "parrotfish"
+      ]
+    },
+    {
+      "id": "copepod",
+      "name": "橈足類樣區",
+      "biome": "ocean",
+      "role": "primary",
+      "model": "microAnimal",
+      "color": "#b1c3ae",
+      "count": 4,
+      "scale": 0.65,
+      "note": "以水體樣區表示浮游動物",
+      "feedsOn": [
+        "o_diatom",
+        "o_dino"
+      ]
+    },
+    {
+      "id": "krill",
+      "name": "磷蝦樣區",
+      "biome": "ocean",
+      "role": "primary",
+      "model": "microAnimal",
+      "color": "#d9ada0",
+      "count": 3,
+      "scale": 0.65,
+      "note": "群體樣區，非單隻個體大小",
+      "feedsOn": [
+        "o_diatom"
+      ]
+    },
+    {
+      "id": "anchovy",
+      "name": "鯷魚",
+      "biome": "ocean",
+      "role": "secondary",
+      "model": "fish",
+      "color": "#7b9cae",
+      "count": 3,
+      "scale": 0.8,
+      "note": "取食浮游動物",
+      "feedsOn": [
+        "copepod"
+      ]
+    },
+    {
+      "id": "tuna",
+      "name": "鮪魚",
+      "biome": "ocean",
+      "role": "higher",
+      "model": "tuna",
+      "color": "#5e819b",
+      "count": 1,
+      "scale": 1.1,
+      "note": "捕食魚類",
+      "feedsOn": [
+        "anchovy"
+      ]
+    },
+    {
+      "id": "shark",
+      "name": "鯊魚",
+      "biome": "ocean",
+      "role": "higher",
+      "model": "shark",
+      "color": "#849ca9",
+      "count": 1,
+      "scale": 1.2,
+      "note": "高階捕食者",
+      "feedsOn": [
+        "tuna"
+      ]
+    },
+    {
+      "id": "arctic_hare",
+      "name": "北極野兔",
+      "biome": "tundra",
+      "role": "primary",
+      "model": "rabbit",
+      "color": "#f1efe8",
+      "count": 2,
+      "scale": 0.93,
+      "note": "以草本及矮柳為食；季節性毛色適應寒地",
+      "feedsOn": [
+        "t_willow",
+        "t_sedge"
+      ]
+    },
+    {
+      "id": "boreal_squirrel",
+      "name": "紅松鼠",
+      "biome": "conifer",
+      "role": "primary",
+      "model": "rodent",
+      "color": "#ae6e43",
+      "count": 2,
+      "scale": 0.84,
+      "note": "取食松樹種子、果實與其他植物資源",
+      "feedsOn": [
+        "c_pine",
+        "c_spruce"
+      ]
+    },
+    {
+      "id": "forest_squirrel",
+      "name": "樹松鼠",
+      "biome": "deciduous",
+      "role": "primary",
+      "model": "rodent",
+      "color": "#a9794e",
+      "count": 2,
+      "scale": 0.85,
+      "note": "在闊葉林取食種子、果實及嫩芽",
+      "feedsOn": [
+        "d_oak",
+        "d_maple"
+      ]
+    },
+    {
+      "id": "forest_hare",
+      "name": "森林野兔",
+      "biome": "deciduous",
+      "role": "primary",
+      "model": "rabbit",
+      "color": "#987558",
+      "count": 2,
+      "scale": 0.84,
+      "note": "取食草本及低矮灌木",
+      "feedsOn": [
+        "d_fern"
+      ]
+    },
+    {
+      "id": "rainforest_monkey",
+      "name": "捲尾猴",
+      "biome": "evergreen",
+      "role": "mixed",
+      "model": "monkey",
+      "color": "#8f7652",
+      "count": 2,
+      "scale": 0.91,
+      "note": "能在樹冠間攀爬，取食果實及小型動物",
+      "feedsOn": [
+        "e_fig"
+      ]
+    },
+    {
+      "id": "rainforest_snake",
+      "name": "雨林蛇",
+      "biome": "evergreen",
+      "role": "secondary",
+      "model": "snake",
+      "color": "#43836a",
+      "count": 1,
+      "scale": 0.81,
+      "note": "在雨林捕食小型脊椎動物",
+      "feedsOn": [
+        "tree_frog"
+      ]
+    },
+    {
+      "id": "savanna_grasshopper",
+      "name": "草原蝗蟲",
+      "biome": "grassland",
+      "role": "primary",
+      "model": "grasshopper",
+      "color": "#b8aa43",
+      "count": 3,
+      "scale": 0.77,
+      "note": "取食草本植物",
+      "feedsOn": [
+        "g_grass",
+        "g_shortgrass"
+      ]
+    },
+    {
+      "id": "savanna_hare",
+      "name": "莽原野兔",
+      "biome": "grassland",
+      "role": "primary",
+      "model": "rabbit",
+      "color": "#b7976b",
+      "count": 2,
+      "scale": 0.86,
+      "note": "取食莽原草本，靠速度與隱蔽逃避天敵",
+      "feedsOn": [
+        "g_shortgrass"
+      ]
+    },
+    {
+      "id": "desert_hare",
+      "name": "沙漠野兔",
+      "biome": "desert",
+      "role": "primary",
+      "model": "rabbit",
+      "color": "#bba37b",
+      "count": 2,
+      "scale": 0.9,
+      "note": "清晨與傍晚活動，取食耐旱植物",
+      "feedsOn": [
+        "s_creosote"
+      ]
+    },
+    {
+      "id": "kit_fox",
+      "name": "小狐（沙漠狐）",
+      "biome": "desert",
+      "role": "secondary",
+      "model": "fox",
+      "color": "#cfa77a",
+      "count": 1,
+      "scale": 0.8,
+      "note": "在北美乾燥地帶捕食小型哺乳類",
+      "feedsOn": [
+        "kangaroo_rat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "生態世界",
+  "short_name": "生態世界",
+  "description": "六大陸域生態系、環境因子比較、群落消長與生態教學的離線互動世界",
+  "lang": "zh-TW",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#74bcea",
+  "theme_color": "#74bcea",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
